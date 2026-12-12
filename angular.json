@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "projects": { "app": {
+    "projectType": "application", "root": "", "sourceRoot": "src",
+    "architect": {
+      "build": { "builder": "@angular/build:application",
+        "options": { "outputPath": "dist/app", "index": "src/index.html", "browser": "src/main.ts",
+          "polyfills": ["zone.js"], "tsConfig": "tsconfig.json",
+          "assets": [{ "glob": "**/*", "input": "public" }],
+          "styles": ["@angular/material/prebuilt-themes/azure-blue.css", "src/styles.css"] },
+        "configurations": { "development": { "optimization": false, "sourceMap": true } } },
+      "serve": { "builder": "@angular/build:dev-server", "options": { "buildTarget": "app:build:development" } }
+    } } }
+}

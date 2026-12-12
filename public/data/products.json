@@ -1,0 +1,178 @@
+[
+ {
+  "id": 1,
+  "name": "Galaxy Nova 5G (128 GB)",
+  "category": "Mobiles",
+  "price": 18999,
+  "mrp": 24999,
+  "rating": 4.4,
+  "emoji": "📱",
+  "description": "Galaxy Nova 5G (128 GB) with a 1-year warranty, free delivery above ₹500 and 7-day easy returns.",
+  "img": "https://loremflickr.com/520/400/smartphone?lock=1"
+ },
+ {
+  "id": 2,
+  "name": "Pixel Edge 8 Pro",
+  "category": "Mobiles",
+  "price": 54999,
+  "mrp": 64999,
+  "rating": 4.6,
+  "emoji": "📱",
+  "description": "Pixel Edge 8 Pro with a 1-year warranty, free delivery above ₹500 and 7-day easy returns.",
+  "img": "https://loremflickr.com/520/400/smartphone?lock=2"
+ },
+ {
+  "id": 3,
+  "name": "Redmi Note Lite",
+  "category": "Mobiles",
+  "price": 11499,
+  "mrp": 14999,
+  "rating": 4.2,
+  "emoji": "📱",
+  "description": "Redmi Note Lite with a 1-year warranty, free delivery above ₹500 and 7-day easy returns.",
+  "img": "https://loremflickr.com/520/400/smartphone?lock=3"
+ },
+ {
+  "id": 4,
+  "name": "UltraBook 14 Core i5",
+  "category": "Laptops",
+  "price": 52990,
+  "mrp": 69990,
+  "rating": 4.3,
+  "emoji": "💻",
+  "description": "UltraBook 14 Core i5 with a 1-year warranty, free delivery above ₹500 and 7-day easy returns.",
+  "img": "https://loremflickr.com/520/400/laptop?lock=4"
+ },
+ {
+  "id": 5,
+  "name": "Gaming Laptop RTX",
+  "category": "Laptops",
+  "price": 84990,
+  "mrp": 104990,
+  "rating": 4.5,
+  "emoji": "💻",
+  "description": "Gaming Laptop RTX with a 1-year warranty, free delivery above ₹500 and 7-day easy returns.",
+  "img": "https://loremflickr.com/520/400/laptop,gaming?lock=5"
+ },
+ {
+  "id": 6,
+  "name": "Student Notebook 15",
+  "category": "Laptops",
+  "price": 32490,
+  "mrp": 41990,
+  "rating": 4.0,
+  "emoji": "💻",
+  "description": "Student Notebook 15 with a 1-year warranty, free delivery above ₹500 and 7-day easy returns.",
+  "img": "https://loremflickr.com/520/400/laptop,notebook?lock=6"
+ },
+ {
+  "id": 7,
+  "name": "Men Cotton Shirt",
+  "category": "Fashion",
+  "price": 599,
+  "mrp": 1499,
+  "rating": 4.1,
+  "emoji": "👕",
+  "description": "Men Cotton Shirt with a 1-year warranty, free delivery above ₹500 and 7-day easy returns.",
+  "img": "https://loremflickr.com/520/400/shirt,men?lock=7"
+ },
+ {
+  "id": 8,
+  "name": "Women Kurta Set",
+  "category": "Fashion",
+  "price": 849,
+  "mrp": 1999,
+  "rating": 4.3,
+  "emoji": "👗",
+  "description": "Women Kurta Set with a 1-year warranty, free delivery above ₹500 and 7-day easy returns.",
+  "img": "https://loremflickr.com/520/400/kurta,indian,dress?lock=8"
+ },
+ {
+  "id": 9,
+  "name": "Running Shoes",
+  "category": "Fashion",
+  "price": 1799,
+  "mrp": 3499,
+  "rating": 4.4,
+  "emoji": "👟",
+  "description": "Running Shoes with a 1-year warranty, free delivery above ₹500 and 7-day easy returns.",
+  "img": "https://loremflickr.com/520/400/running,shoes?lock=9"
+ },
+ {
+  "id": 10,
+  "name": "Denim Jacket",
+  "category": "Fashion",
+  "price": 1299,
+  "mrp": 2799,
+  "rating": 4.0,
+  "emoji": "🧥",
+  "description": "Denim Jacket with a 1-year warranty, free delivery above ₹500 and 7-day easy returns.",
+  "img": "https://loremflickr.com/520/400/denim,jacket?lock=10"
+ },
+ {
+  "id": 11,
+  "name": "Bluetooth Earbuds",
+  "category": "Audio",
+  "price": 1499,
+  "mrp": 3999,
+  "rating": 4.2,
+  "emoji": "🎧",
+  "description": "Bluetooth Earbuds with a 1-year warranty, free delivery above ₹500 and 7-day easy returns.",
+  "img": "https://loremflickr.com/520/400/earbuds?lock=11"
+ },
+ {
+  "id": 12,
+  "name": "Over-Ear Headphones",
+  "category": "Audio",
+  "price": 2999,
+  "mrp": 5999,
+  "rating": 4.5,
+  "emoji": "🎧",
+  "description": "Over-Ear Headphones with a 1-year warranty, free delivery above ₹500 and 7-day easy returns.",
+  "img": "https://loremflickr.com/520/400/headphones?lock=12"
+ },
+ {
+  "id": 13,
+  "name": "Portable Speaker",
+  "category": "Audio",
+  "price": 1999,
+  "mrp": 3499,
+  "rating": 4.3,
+  "emoji": "🔊",
+  "description": "Portable Speaker with a 1-year warranty, free delivery above ₹500 and 7-day easy returns.",
+  "img": "https://loremflickr.com/520/400/bluetooth,speaker?lock=13"
+ },
+ {
+  "id": 14,
+  "name": "Non-Stick Cookware Set",
+  "category": "Home",
+  "price": 1199,
+  "mrp": 2499,
+  "rating": 4.2,
+  "emoji": "🍳",
+  "description": "Non-Stick Cookware Set with a 1-year warranty, free delivery above ₹500 and 7-day easy returns.",
+  "img": "https://loremflickr.com/520/400/cookware,pan?lock=14"
+ },
+ {
+  "id": 15,
+  "name": "LED Desk Lamp",
+  "category": "Home",
+  "price": 699,
+  "mrp": 1299,
+  "rating": 4.1,
+  "emoji": "💡",
+  "description": "LED Desk Lamp with a 1-year warranty, free delivery above ₹500 and 7-day easy returns.",
+  "img": "https://loremflickr.com/520/400/desk,lamp?lock=15"
+ },
+ {
+  "id": 16,
+  "name": "Cotton Bedsheet Set",
+  "category": "Home",
+  "price": 799,
+  "mrp": 1799,
+  "rating": 4.4,
+  "emoji": "🛏️",
+  "description": "Cotton Bedsheet Set with a 1-year warranty, free delivery above ₹500 and 7-day easy returns.",
+  "img": "https://loremflickr.com/520/400/bedsheet,bedroom?lock=16"
+ }
+]
